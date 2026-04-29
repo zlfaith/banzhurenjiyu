@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "KQYVSMnQN3x5Navsm8ieDZUSGCMHBo8wp8R8uCxvle7YoveHq7y+kttJuCm40iIvm72AOocF0ai4sOfQ77oiow==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zx\\Desktop\\班主任寄语设置倒计时\\DesktopMessageApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zx\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\6.0.36\\microsoft.netcore.app.runtime.win-x64.6.0.36.nupkg.sha512",
+    "C:\\Users\\zx\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\6.0.36\\microsoft.windowsdesktop.app.runtime.win-x64.6.0.36.nupkg.sha512",
+    "C:\\Users\\zx\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\6.0.36\\microsoft.aspnetcore.app.runtime.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

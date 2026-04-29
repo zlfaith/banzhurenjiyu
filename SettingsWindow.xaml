@@ -1,0 +1,88 @@
+<Window x:Class="DesktopMessageApp.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DesktopMessageApp"
+        mc:Ignorable="d"
+        Title="设置"
+        Height="800"
+        Width="450"
+        WindowStartupLocation="CenterOwner">
+    <Grid>
+        <!-- 背景 -->
+        <Border>
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#FF34495E" Offset="0"/>
+                    <GradientStop Color="#FF2C3E50" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+        
+        <!-- 内容容器 -->
+        <StackPanel Margin="30">
+            <!-- 标题区域 -->
+            <TextBlock Text="设置" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,20,0,10"/>
+            
+            <!-- 分隔线 -->
+            <Border Height="2" Background="#FF3498DB" Margin="0,10,0,20"/>
+            
+            <!-- 寄语设置 -->
+            <StackPanel>
+                <TextBlock Text="班主任寄语（每行一条）：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,0,0,8"/>
+                <TextBox x:Name="MessageTextBox" TextWrapping="Wrap" AcceptsReturn="True" Height="150" FontSize="14" Margin="0,0,0,20"/>
+            </StackPanel>
+            
+            <!-- 倒计时名称设置 -->
+            <StackPanel>
+                <TextBlock Text="倒计时名称：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,0,0,8"/>
+                <TextBox x:Name="CountdownNameTextBox" FontSize="14" Margin="0,0,0,20"/>
+            </StackPanel>
+            
+            <!-- 寄语字号设置 -->
+            <StackPanel>
+                <TextBlock Text="寄语字号：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,0,0,8"/>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="小" FontSize="12" Margin="0,0,10,0"/>
+                    <Slider x:Name="FontSizeSlider" Minimum="12" Maximum="50" Value="18" TickFrequency="2" IsSnapToTickEnabled="True" Width="200"/>
+                    <TextBlock Text="大" FontSize="12" Margin="10,0,0,0"/>
+                    <TextBlock x:Name="FontSizeValueText" Text="18" FontSize="14" Margin="10,0,0,0" Width="30" HorizontalAlignment="Right"/>
+                </StackPanel>
+            </StackPanel>
+            
+            <!-- 倒计时字号设置 -->
+            <StackPanel>
+                <TextBlock Text="倒计时字号：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,20,0,8"/>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="小" FontSize="12" Margin="0,0,10,0"/>
+                    <Slider x:Name="CountdownFontSizeSlider" Minimum="12" Maximum="50" Value="20" TickFrequency="2" IsSnapToTickEnabled="True" Width="200"/>
+                    <TextBlock Text="大" FontSize="12" Margin="10,0,0,0"/>
+                    <TextBlock x:Name="CountdownFontSizeValueText" Text="20" FontSize="14" Margin="10,0,0,0" Width="30" HorizontalAlignment="Right"/>
+                </StackPanel>
+            </StackPanel>
+            
+            <!-- 对齐方式设置 -->
+            <StackPanel>
+                <TextBlock Text="对齐方式：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,20,0,8"/>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <RadioButton x:Name="LeftAlignRadio" Content="左对齐" Margin="0,0,20,0" IsChecked="True"/>
+                    <RadioButton x:Name="CenterAlignRadio" Content="居中" Margin="0,0,20,0"/>
+                    <RadioButton x:Name="RightAlignRadio" Content="右对齐"/>
+                </StackPanel>
+            </StackPanel>
+            
+            <!-- 目标日期设置 -->
+            <StackPanel>
+                <TextBlock Text="目标日期：" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="0,20,0,8"/>
+                <DatePicker x:Name="TargetDatePicker" FontSize="14"/>
+            </StackPanel>
+            
+            <!-- 按钮容器 -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,30,0,20">
+                <Button x:Name="SaveButton" Content="保存" Click="SaveButton_Click" Width="100" Height="36" FontSize="14" FontWeight="SemiBold"/>
+                <Button x:Name="CancelButton" Content="取消" Click="CancelButton_Click" Width="100" Height="36" FontSize="14" FontWeight="SemiBold" Margin="15,0,0,0"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
